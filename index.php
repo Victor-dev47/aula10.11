@@ -20,7 +20,4 @@ echo "round($num)= ".round($num)."(mais proximo) <br>";
 // função numero aleatório
 echo "rand(1,100)= ".rand(1,100)."<br><br>";
 
-
-
-
 ?>
